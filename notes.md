@@ -7,4 +7,3 @@ let message = "Salut!"
 ~~~
 
 ---
-## 2è Titre important !
